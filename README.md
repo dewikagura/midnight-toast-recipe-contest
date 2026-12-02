@@ -1,27 +1,25 @@
-[![make.fun · u-carbon-forge-the-midnight-toast-recipe-contest-561c0226](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
-[![rank](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/dewikagura/midnight-toast-recipe-contest/rank.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
-[![reward](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/dewikagura/midnight-toast-recipe-contest/reward.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
+[![make.fun](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
+[![Rank](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/dewikagura/midnight-toast-recipe-contest/rank.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/leaderboard)
+[![Reward](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/dewikagura/midnight-toast-recipe-contest/reward.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
 
 Bounty: https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226
 
-# Midnight Toast Recipe Contest
+# Midnight Soy-Honey Toast
 
-Entry for [The Midnight Toast Recipe Contest](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226) on make.fun.
+> Midnight Soy-Honey Toast
+>
+> Take one thick slice of white bread and toast it until the edges turn deep gold and the crust crackles. While it is still steaming, spread 1 tablespoon of salted butter over the top and let it sink into every crater. Drizzle 1 teaspoon of soy sauce across the butter, then follow with 1 teaspoon of honey. The butter turns salty and shining under the honey; finish with a pinch of chilli flakes. Eat it standing at the kitchen sink, before it cools.
 
-## The recipe
+It takes a single slice of bread and four everyday pantry staples — salted butter, soy sauce, honey, and chilli flakes — with no special equipment at all. The whole thing comes together in the time it takes the toaster to pop, and the best part is eating it hot, straight from the counter, before it has a chance to cool.
 
-Midnight soy-honey toast. Take one thick slice of white bread and toast it until the edges go dark gold. While it is still hot, spread 1 tablespoon of salted butter so it melts into every hole. Drizzle 1 teaspoon of soy sauce over the butter, then 1 teaspoon of honey. The butter goes salty and glossy under the honey, and a pinch of chilli flakes wakes the whole thing up. Eat it standing in the kitchen, over the sink, before it cools.
-
-One slice of bread, four ordinary pantry ingredients: salted butter, soy sauce, honey, chilli flakes. No special equipment.
-
-## How it works
-
-`main.ts` writes the recipe text to `/output/entry.txt` (UTF-8, 1–600 characters, as the competition requires). Run with Node 22:
+## Run
 
 ```sh
 node main.ts
 ```
 
+This writes the recipe to `/output/entry.txt`.
+
 ## License
 
-MIT — see `LICENSE`.
+MIT — see [LICENSE](LICENSE).
